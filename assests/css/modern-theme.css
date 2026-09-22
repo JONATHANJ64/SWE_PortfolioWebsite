@@ -1,0 +1,181 @@
+/* Modern Minimal Portfolio Theme - 2025 */
+/* Simple color scheme: Dark background with blue accents */
+
+:root {
+    /* Simple Modern Colors */
+    --bg-primary: #0a0e27;
+    --bg-secondary: #151a35;
+    --bg-card: #1a1f3a;
+    --text-primary: #e2e8f0;
+    --text-secondary: #94a3b8;
+    --accent: #3b82f6;
+    --accent-hover: #60a5fa;
+    --border: rgba(255, 255, 255, 0.1);
+}
+
+/* Override existing styles */
+body {
+    background-color: var(--bg-primary) !important;
+    color: var(--text-primary) !important;
+}
+
+.navbar {
+    background: linear-gradient(180deg, var(--bg-secondary) 0%, var(--bg-card) 100%) !important;
+}
+
+.bg-base {
+    background-color: var(--bg-card) !important;
+    border: 1px solid var(--border);
+}
+
+.text-brand {
+    color: var(--accent) !important;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-primary) !important;
+}
+
+p, li {
+    color: var(--text-secondary) !important;
+}
+
+.btn-brand {
+    background-color: var(--accent) !important;
+    border-color: var(--accent) !important;
+    color: white !important;
+    transition: all 0.3s ease;
+}
+
+.btn-brand:hover {
+    background-color: var(--accent-hover) !important;
+    border-color: var(--accent-hover) !important;
+    transform: translateY(-2px);
+}
+
+.link-custom {
+    color: var(--accent) !important;
+}
+
+.link-custom:hover {
+    color: var(--accent-hover) !important;
+}
+
+.shadow-effect:hover {
+    box-shadow: 0 8px 16px rgba(59, 130, 246, 0.2) !important;
+    transform: translateY(-4px);
+}
+
+.navbar-brand img {
+    border: 4px solid var(--accent) !important;
+}
+
+.social-icons a {
+    background-color: var(--bg-card) !important;
+    border: 1px solid var(--border);
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background-color: var(--accent) !important;
+    border-color: var(--accent) !important;
+    transform: translateY(-2px);
+}
+
+.social-icons2 a {
+    color: var(--accent) !important;
+    font-size: 32px;
+    margin-right: 15px;
+    transition: all 0.3s ease;
+}
+
+.social-icons2 a:hover {
+    color: var(--accent-hover) !important;
+    transform: scale(1.1);
+}
+
+/* Form styles */
+#contact .form-control {
+    background-color: var(--bg-card) !important;
+    border: 1px solid var(--border) !important;
+    color: var(--text-primary) !important;
+}
+
+#contact .form-control:focus {
+    border-color: var(--accent) !important;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1) !important;
+}
+
+#contact .form-control::placeholder {
+    color: var(--text-secondary) !important;
+}
+
+/* Card hover effects */
+.card-custom {
+    transition: all 0.3s ease;
+    border: 1px solid var(--border);
+}
+
+.card-custom:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 24px rgba(59, 130, 246, 0.15) !important;
+}
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Better spacing */
+section {
+    padding: 80px 0;
+}
+
+/* Improved readability */
+.lead {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    color: var(--text-secondary) !important;
+}
+
+/* Certification cards - prevent text overflow */
+#certifications .bg-base {
+    min-height: 200px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+#certifications h5,
+#certifications h6 {
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+#certifications h6 small {
+    font-size: 0.75rem;
+    line-height: 1.4;
+    color: var(--text-secondary) !important;
+    font-family: 'Courier New', monospace;
+    display: block;
+    margin-top: 0.5rem;
+}
+
+/* Equal height certification cards */
+#certifications .col-lg-4 {
+    display: flex;
+}
+
+/* Ensure all cards have proper padding and text wrapping */
+.bg-base {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
+
+.bg-base h6 {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+}
